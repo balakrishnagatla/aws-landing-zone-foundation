@@ -1,0 +1,11 @@
+framework:
+  - terraform
+  - github_actions
+
+skip-check:
+  - id: CKV_AWS_144   # S3 cross-region replication: single-region reference
+                       # architecture by design.
+    reason: "Not applicable to a single-region reference deployment; see docs/ARCHITECTURE.md"
+
+compact: true
+quiet: false

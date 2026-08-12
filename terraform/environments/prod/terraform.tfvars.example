@@ -1,0 +1,11 @@
+aws_region          = "us-east-1"
+deployment_role_arn = "arn:aws:iam::333333333333:role/github-actions-terraform-prod"
+cost_center         = "PLATFORM-ENG-001"
+
+vpc_cidr = "10.30.0.0/16"
+azs      = ["us-east-1a", "us-east-1b", "us-east-1c"]
+kms_key_arn = "arn:aws:kms:us-east-1:333333333333:key/00000000-0000-0000-0000-000000000000"
+
+tags = {
+  Owner = "platform-engineering"
+}

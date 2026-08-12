@@ -1,0 +1,10 @@
+aws_region           = "us-east-1"
+deployment_role_arn  = "arn:aws:iam::111111111111:role/github-actions-terraform-management"
+cost_center          = "PLATFORM-ENG-001"
+
+organizational_units = ["Security", "Infrastructure", "Workloads"]
+denied_regions        = []
+
+tags = {
+  Owner = "platform-engineering"
+}
